@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "LTEE Project"
+abstract: "A reproducible analysis project for LTEE variant calling"
+type: software
+authors:
+  - given-names: "Herika"
+    family-names: "Hayurani"
+    email: "herika.hayurani@gmail.com"
+    orcid: "https://orcid.org/0000-0002-4881-5028"
+repository-code: "https://github.com/hhayurani/ltee-project"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-22"
