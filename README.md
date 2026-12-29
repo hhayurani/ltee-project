@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25734687.svg)](https://doi.org/10.5281/zenodo.25734687)
+
 # LTEE Project
 
 A reproducible analysis project for LTEE variant calling
